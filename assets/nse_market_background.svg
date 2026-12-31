@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F8F1E5"/>
+      <stop offset="1" stop-color="#D7C0A2"/>
+    </linearGradient>
+    <linearGradient id="building" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8D6A53"/>
+      <stop offset="1" stop-color="#493B36"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#sky)"/>
+  <circle cx="1300" cy="210" r="118" fill="#FFFFFF" opacity=".28"/>
+  <path d="M0 690 210 590 385 652 570 518 760 612 960 460 1140 540 1350 380 1600 500V1000H0Z"
+        fill="#B48E70" opacity=".30"/>
+  <path d="M0 782 250 670 450 740 680 622 900 720 1125 566 1340 635 1600 495V1000H0Z"
+        fill="#8B6B56" opacity=".30"/>
+  <g fill="#71584B" opacity=".38">
+    <path d="M150 1000V690h94v310Zm112 0V620h130v380Zm150 0V735h100v265Zm120 0V575h155v425Zm176 0V675h110v325Zm132 0V530h160v470Zm185 0V650h105v350Zm130 0V575h170v425Z"/>
+  </g>
+  <g fill="url(#building)" opacity=".42">
+    <path d="M690 1000V360h220l86 92v548Z"/>
+    <path d="m910 360 86 92H910Z" fill="#BA9474"/>
+    <path d="M735 1000V430h135v570Z" fill="#E6D2B8" opacity=".48"/>
+    <path d="M760 460h86v24h-86Zm0 58h86v24h-86Zm0 58h86v24h-86Zm0 58h86v24h-86Zm0 58h86v24h-86Zm0 58h86v24h-86Zm0 58h86v24h-86Z"
+          fill="#F8EEDD" opacity=".78"/>
+    <path d="M690 355h220v28H690Z" fill="#493B36"/>
+  </g>
+  <g fill="none" stroke="#7B2737" stroke-linecap="round" stroke-linejoin="round" opacity=".58">
+    <path d="m110 500 148-104 110 64 148-154 116 78 146-112 144 51 142-144 112 56 160-140"
+          stroke-width="13"/>
+    <path d="m1310 132 66 8-14 66" stroke-width="13"/>
+  </g>
+  <text x="1045" y="245" fill="#5A2834" fill-opacity=".34"
+        font-family="Arial, Helvetica, sans-serif" font-size="190" font-weight="700"
+        letter-spacing="12">NSE</text>
+  <path d="M0 895c260-62 422 53 671-3s420-74 929 8v100H0Z"
+        fill="#F4E5CE" opacity=".62"/>
+</svg>
